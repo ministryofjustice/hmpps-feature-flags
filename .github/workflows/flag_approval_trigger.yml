@@ -1,0 +1,26 @@
+# Unprivileged half of the flag approval check. It does nothing itself: its
+# completion fires the `workflow_run` trigger in flag_approval.yml, which runs
+# from main with the app secrets and re-evaluates the PR from the API.
+#
+# GitHub blocks `pull_request_target` in public repos, and a plain
+# `pull_request` workflow with secrets would run whatever version of the
+# workflow the PR branch contains. Splitting it this way means a PR can edit
+# this file all it likes - the worst it can do is not trigger the check, which
+# leaves the required `flag-approval` status missing and the PR blocked.
+#
+# Keep `name` in step with `workflows` in flag_approval.yml.
+name: Flag Approval Trigger
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+  pull_request_review:
+    types: [submitted, dismissed]
+
+permissions: {}
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Handing over to the Flag Approval workflow'

@@ -90,6 +90,11 @@ flags:
       name: manage_my_community_sentence.phone_number
       type: BOOLEAN_FLAG_TYPE
       enabled: true
+    - key: psr-external-status
+      name: PSR DECEMBER CHANGES
+      type: BOOLEAN_FLAG_TYPE
+      description: feature flag for using the new external_status column on document table in delius
+      enabled: true
 segments:
     - key: tier-to-delius-v3-test-users
       name: Tier V3 Testers

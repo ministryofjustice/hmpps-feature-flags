@@ -85,3 +85,8 @@ flags:
       name: manage_my_community_sentence.phone_number
       type: BOOLEAN_FLAG_TYPE
       enabled: false
+    - key: psr-external-status
+      name: PSR DEC CHANGES
+      type: BOOLEAN_FLAG_TYPE
+      description: feature flag for using the new external_status column on document table in delius
+      enabled: true

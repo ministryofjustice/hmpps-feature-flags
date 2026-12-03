@@ -81,6 +81,10 @@ flags:
       name: manage_my_community_sentence.phone_number
       type: BOOLEAN_FLAG_TYPE
       enabled: true
+    - key: psr-external-status
+      name: PSR DEC CHANGES
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
 segments:
     - key: tier-v3-testers
       name: Tier V3 Testers

@@ -31,3 +31,8 @@ flags:
           attachment:
             heading: Planned downtime
             message: Assess and plan will be unavailable from 8am on Wednesday 25 November 2026 for 1 hour.
+    - key: sp-enable-new-early-engagement-identification
+      name: sp-enable-new-early-engagement-identification
+      type: BOOLEAN_FLAG_TYPE
+      description: Temporary flag to enable the new early engagement identification in the MPoP supervision package component
+      enabled: false

@@ -40,4 +40,4 @@ flags:
     - key: chart-of-accounts-enabled
       name: chart-of-accounts-enabled
       type: BOOLEAN_FLAG_TYPE
-      enabled: false
+      enabled: true

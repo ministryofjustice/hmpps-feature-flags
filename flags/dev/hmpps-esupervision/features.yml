@@ -47,7 +47,7 @@ flags:
       name: maddieTestFlag
       type: BOOLEAN_FLAG_TYPE
       description: maddie flag for testing - enabled as default value
-      enabled: true
+      enabled: false
 segments:
     - key: test-environment
       name: Test environment

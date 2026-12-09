@@ -43,6 +43,11 @@ flags:
                 - test-environment
             operator: OR_SEGMENT_OPERATOR
             value: true
+    - key: enablePhotoApi
+      name: enablePhotoApi
+      type: BOOLEAN_FLAG_TYPE
+      description: Use dedicated photo API, otherwise use the esupervisino-api
+      enabled: true
 segments:
     - key: test-environment
       name: Test environment

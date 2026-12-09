@@ -43,6 +43,11 @@ flags:
                 - test-environment
             operator: OR_SEGMENT_OPERATOR
             value: true
+    - key: maddieTestFlag
+      name: maddieTestFlag
+      type: BOOLEAN_FLAG_TYPE
+      description: maddie flag for testing - enabled as default value
+      enabled: true
 segments:
     - key: test-environment
       name: Test environment

@@ -7,7 +7,7 @@ flags:
       name: test
       type: BOOLEAN_FLAG_TYPE
       description: test
-      enabled: false
+      enabled: true
       rollouts:
         - threshold:
             percentage: 100

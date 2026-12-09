@@ -1,3 +1,10 @@
+version: "1.6"
 namespace:
     key: hmpps-activities-management
     name: Activities and Appointments
+flags:
+    - key: test
+      name: test
+      type: BOOLEAN_FLAG_TYPE
+      description: test
+      enabled: false

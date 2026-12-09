@@ -17,4 +17,5 @@ flags:
       variants:
         - default: true
           key: submission-disabled-message
-          attachment: {}
+          attachment:
+            message: testMessage

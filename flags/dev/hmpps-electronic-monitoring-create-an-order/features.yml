@@ -12,10 +12,8 @@ flags:
       name: submission-disabled-message
       type: VARIANT_FLAG_TYPE
       enabled: true
-      metadata:
-        message: You will not be able to submit an order between 7:30am and 10:30am on 10th December 2026 while we make changes to the service. You can continue working on and saving draft orders.
       variants:
         - default: true
           key: submission-disabled-message
           attachment:
-            message: testMessage
+            message: You will not be able to submit an order between 7:30am and 10:30am on 10th December 2026 while we make changes to the service. You can continue working on and saving draft orders.

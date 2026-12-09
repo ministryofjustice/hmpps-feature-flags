@@ -46,7 +46,7 @@ flags:
     - key: maddieTestFlag
       name: maddieTestFlag
       type: BOOLEAN_FLAG_TYPE
-      enabled: false
+      enabled: true
 segments:
     - key: test-environment
       name: Test environment

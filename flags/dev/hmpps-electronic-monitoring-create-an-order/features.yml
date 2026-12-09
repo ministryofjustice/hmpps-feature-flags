@@ -1,4 +1,10 @@
+version: "1.6"
 namespace:
     key: hmpps-electronic-monitoring-create-an-order
     name: hmpps-electronic-monitoring-create-an-order
     description: Feature flags for CEMO
+flags:
+    - key: submission-enabled
+      name: submission-enabled
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true

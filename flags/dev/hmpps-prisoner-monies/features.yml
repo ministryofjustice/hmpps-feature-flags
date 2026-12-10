@@ -8,4 +8,4 @@ flags:
       name: use-prisoner-finance-for-accounts
       type: BOOLEAN_FLAG_TYPE
       description: Use Prisoner Finance for prisoners' account balances instead of NOMIS. Only to be flipped on after PF is implemented and released.
-      enabled: false
+      enabled: true

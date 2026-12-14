@@ -129,6 +129,11 @@ flags:
                 - ppcs-booking-tool-rollout
             operator: OR_SEGMENT_OPERATOR
             value: true
+    - key: Fin-s-test-flag
+      name: Fin's test flag
+      type: BOOLEAN_FLAG_TYPE
+      description: quick flag for testing
+      enabled: true
 segments:
     - key: PPUD-Oct-2025-rollout
       name: PPUD Oct 2025 rollout

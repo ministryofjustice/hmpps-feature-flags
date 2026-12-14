@@ -84,7 +84,7 @@ flags:
     - key: psr-external-status
       name: PSR DEC CHANGES
       type: BOOLEAN_FLAG_TYPE
-      enabled: false
+      enabled: true
 segments:
     - key: tier-v3-testers
       name: Tier V3 Testers

@@ -9,9 +9,9 @@ permissions:
 env:
   # Must match the image version in flipt/Dockerfile — the "Check Flipt version"
   # step fails the build if they drift.
-  INSTALL_FLIPT_VERSION: v2.14.0
+  INSTALL_FLIPT_VERSION: v2.14.2
   INSTALL_FLIPT_ARCHIVE: flipt_linux_x86_64.tar.gz
-  INSTALL_FLIPT_SHA256: e62e91b44181b2d36a22192fb94c679e74309dbb6e617231021967c11dc0fb2f
+  INSTALL_FLIPT_SHA256: 5fd81c3b3139cb1865bb901e7d3613bedb5c4cb2a3fdc7183d3e8e3f0a06e5da
   GO_VERSION: 1.24.5
 
 jobs:

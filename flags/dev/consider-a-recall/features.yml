@@ -134,6 +134,11 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: quick flag for testing
       enabled: true
+    - key: CounterSignatureFlag
+      name: CounterSignatureFlag
+      type: BOOLEAN_FLAG_TYPE
+      description: Counter signature flag
+      enabled: true
 segments:
     - key: PPUD-Oct-2025-rollout
       name: PPUD Oct 2025 rollout

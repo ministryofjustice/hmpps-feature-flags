@@ -12,6 +12,11 @@ flags:
       name: sp-enable-smart-survey-in-national-rollout
       type: BOOLEAN_FLAG_TYPE
       enabled: false
+    - key: san-v1-enable-smart-survey-in-private-beta
+      name: san-v1-enable-smart-survey-in-private-beta
+      type: BOOLEAN_FLAG_TYPE
+      description: Shows the SmartSurvey CSAT survey to private beta users who have completed a SAN v1 assessment
+      enabled: false
     - key: sp-enable-print-and-share
       name: sp-enable-print-and-share
       type: BOOLEAN_FLAG_TYPE

@@ -1,0 +1,27 @@
+namespace:
+    key: hmpps-public-protection-in-prisons
+    name: Public Protection in Prisons
+flags:
+    # ==========================================
+    # UI Flags
+    # ==========================================
+    - key: ui.test-flag
+      name: "[UI] Test flag"
+      description: UI Test feature flag, does not do anything
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+      metadata:
+          layer: ui
+          owner: frontend-team
+
+    # ==========================================
+    # API Flags
+    # ==========================================
+    - key: api.test-flag
+      name: "[API] Test flag"
+      description: UI Test feature flag, does not do anything
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+      metadata:
+          layer: api
+          owner: backend-team

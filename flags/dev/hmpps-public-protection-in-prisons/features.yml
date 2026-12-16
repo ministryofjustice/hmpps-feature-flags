@@ -5,7 +5,7 @@ flags:
     # ==========================================
     # UI Flags
     # ==========================================
-    - key: ui.test-flag
+    - key: ui-test-flag
       name: "[UI] Test flag"
       description: UI Test feature flag, does not do anything
       type: BOOLEAN_FLAG_TYPE
@@ -17,7 +17,7 @@ flags:
     # ==========================================
     # API Flags
     # ==========================================
-    - key: api.test-flag
+    - key: api-test-flag
       name: "[API] Test flag"
       description: UI Test feature flag, does not do anything
       type: BOOLEAN_FLAG_TYPE

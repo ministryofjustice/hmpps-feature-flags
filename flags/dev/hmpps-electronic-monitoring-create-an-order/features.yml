@@ -20,4 +20,4 @@ flags:
     - key: get-api-enabled
       name: get-api-enabled
       type: BOOLEAN_FLAG_TYPE
-      enabled: true
+      enabled: false

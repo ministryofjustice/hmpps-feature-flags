@@ -34,3 +34,7 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: Enables the view subscription page
       enabled: false
+    - key: advances-enabled
+      name: advances-enabled
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true

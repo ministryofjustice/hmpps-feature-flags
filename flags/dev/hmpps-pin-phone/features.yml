@@ -25,7 +25,7 @@ flags:
       name: view-call-history
       type: BOOLEAN_FLAG_TYPE
       description: View Prisoner Call History
-      enabled: false
+      enabled: true
 segments:
     - key: view-contacts-active-prisons
       name: view-contacts-active prisons

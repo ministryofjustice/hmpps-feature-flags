@@ -14,11 +14,6 @@ flags:
             keys:
                 - PPUD-Oct-2025-rollout
             value: true
-    - key: ui-flagRecommendationsPage
-      name: '[UI] Recommendations tab'
-      type: BOOLEAN_FLAG_TYPE
-      description: Shows a "Recommendations" tab in Case summary, with a list of all recommendations that have been created for that CRN
-      enabled: false
     - key: ui-flagDeleteRecommendation
       name: '[UI] Allow deletion of a recommendation'
       type: BOOLEAN_FLAG_TYPE
@@ -122,23 +117,18 @@ flags:
       name: '[UI] Booking Tool Access'
       type: BOOLEAN_FLAG_TYPE
       description: Enables access to the booking tool for all users
-      enabled: true
+      enabled: false
       rollouts:
         - segment:
             keys:
                 - ppcs-booking-tool-rollout
             operator: OR_SEGMENT_OPERATOR
             value: true
-    - key: Fin-s-test-flag
-      name: Fin's test flag
-      type: BOOLEAN_FLAG_TYPE
-      description: quick flag for testing
-      enabled: true
-    - key: CounterSignatureFlag
-      name: CounterSignatureFlag
+    - key: newCounterSignatureFlow
+      name: [UI] New counter signature flow
       type: BOOLEAN_FLAG_TYPE
       description: Counter signature flag
-      enabled: true
+      enabled: false
       rollouts:
         - segment:
             keys:
@@ -154,7 +144,6 @@ segments:
           property: currentDateTime
           operator: gte
           value: "2025-10-31T14:51:00Z"
-          description: 5.32pm rollout
       match_type: ALL_MATCH_TYPE
     - key: ftr48-template
       name: '[API] FTR48 template'
@@ -225,9 +214,14 @@ segments:
         - type: DATETIME_COMPARISON_TYPE
           property: Time
           operator: gte
-          value: "2026-11-05T00:00:00Z"
+          value: "2026-11-09T00:00:00Z"
       match_type: ALL_MATCH_TYPE
     - key: Counter-Signature-RollOut-2027
       name: Counter Signature RollOut -2027
       description: Counter Signature RollOut-2027
-      match_type: ALL_MATCH_TYPE
+      constraints:
+        - type: DATETIME_COMPARISON_TYPE
+          property: Time
+          operator: gte
+          value: "2027-07-09T00:00:00Z"
+      match_type: ALL_MATCH_TYPE    

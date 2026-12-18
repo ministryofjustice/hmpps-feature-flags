@@ -48,3 +48,8 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: Temporary flag to enable the new early engagement identification in the MPoP supervision package component
       enabled: true
+    - key: sp-enable-remove-women-cases-extra-appt
+      name: sp-enable-remove-women-cases-extra-appt
+      type: BOOLEAN_FLAG_TYPE
+      description: Temporary feature flag to enable removal of the extra discretionary appointments content for women in tiers C to G
+      enabled: false

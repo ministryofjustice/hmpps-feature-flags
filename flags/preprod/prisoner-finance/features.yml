@@ -41,8 +41,4 @@ flags:
     - key: chart-of-accounts-enabled
       name: chart-of-accounts-enabled
       type: BOOLEAN_FLAG_TYPE
-      enabled: false
-      rollouts:
-        - threshold:
-            percentage: 100
-            value: true
+      enabled: true

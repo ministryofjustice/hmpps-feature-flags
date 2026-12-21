@@ -1,0 +1,55 @@
+version: "1.6"
+namespace:
+    key: hmpps-arns-assessment-platform-training
+    name: hmpps-arns-assessment-platform-training
+    description: ARNS Assessment Platform (Training)
+flags:
+    - key: sp-enable-smart-survey-in-private-beta
+      name: sp-enable-smart-survey-in-private-beta
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
+    - key: sp-enable-smart-survey-in-national-rollout
+      name: sp-enable-smart-survey-in-national-rollout
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
+    - key: san-v1-enable-smart-survey-in-private-beta
+      name: san-v1-enable-smart-survey-in-private-beta
+      type: BOOLEAN_FLAG_TYPE
+      description: Shows the SmartSurvey CSAT survey to private beta users who have completed a SAN v1 assessment
+      enabled: false
+    - key: sp-enable-print-and-share
+      name: sp-enable-print-and-share
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+    - key: sp-enable-supervision-package
+      name: sp-enable-supervision-package
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+    - key: sp-downtime-notification-banner-content
+      name: 'sp-downtime-notification-banner-content '
+      type: VARIANT_FLAG_TYPE
+      description: ' Holds the heading and message for the downtime banner'
+      enabled: false
+      variants:
+        - default: true
+          key: announcement
+          name: Banner content
+          description: Controls the content of the Sentence Plan downtime notification banner. The selected variant must include a JSON attachment with non-empty heading and message fields. If the flag is disabled, the banner is not shown.
+          attachment:
+            heading: Planned downtime
+            message: Assess and plan will be unavailable from 8am on Wednesday 25 November 2026 for 1 hour.
+    - key: sp-enable-plan-agreement-updates
+      name: sp-enable-plan-agreement-updates
+      type: BOOLEAN_FLAG_TYPE
+      description: Temporary flag to enable the updated sentence plan agreement journey
+      enabled: false
+    - key: sp-enable-new-early-engagement-identification
+      name: sp-enable-new-early-engagement-identification
+      type: BOOLEAN_FLAG_TYPE
+      description: Temporary flag to enable the new early engagement identification in the MPoP supervision package component
+      enabled: true
+    - key: sp-enable-remove-women-cases-extra-appt
+      name: sp-enable-remove-women-cases-extra-appt
+      type: BOOLEAN_FLAG_TYPE
+      description: Temporary feature flag to enable removal of the extra discretionary appointments content for women in tiers C to G
+      enabled: false

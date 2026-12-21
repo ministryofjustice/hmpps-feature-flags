@@ -38,3 +38,7 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: Enables the view subscription page
       enabled: true
+    - key: chart-of-accounts-enabled
+      name: chart-of-accounts-enabled
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false

@@ -134,8 +134,8 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: quick flag for testing
       enabled: true
-    - key: CounterSignatureFlag
-      name: CounterSignatureFlag
+    - key: newCounterSignatureFlow
+      name: [UI] New counter signature flow
       type: BOOLEAN_FLAG_TYPE
       description: Counter signature flag
       enabled: true
@@ -230,4 +230,9 @@ segments:
     - key: Counter-Signature-RollOut-2027
       name: Counter Signature RollOut -2027
       description: Counter Signature RollOut-2027
+      constraints:
+        - type: DATETIME_COMPARISON_TYPE
+          property: Time
+          operator: gte
+          value: "2027-07-09T00:00:00Z"
       match_type: ALL_MATCH_TYPE

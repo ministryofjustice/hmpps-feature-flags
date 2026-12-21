@@ -120,7 +120,7 @@ flags:
             operator: OR_SEGMENT_OPERATOR
             value: true
     - key: newCounterSignatureFlow
-      name: UI New counter signature flow
+      name: '[UI] New counter signature flow'
       type: BOOLEAN_FLAG_TYPE
       description: Counter signature flag
       enabled: false

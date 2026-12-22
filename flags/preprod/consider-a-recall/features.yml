@@ -119,7 +119,7 @@ flags:
                 - ppcs-booking-tool-rollout
             operator: OR_SEGMENT_OPERATOR
             value: true
-    - key: newCounterSignatureFlow
+    - key: ui-newCounterSignatureFlow
       name: '[UI] New counter signature flow'
       type: BOOLEAN_FLAG_TYPE
       description: Counter signature flag

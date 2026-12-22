@@ -134,7 +134,7 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: quick flag for testing
       enabled: true
-    - key: newCounterSignatureFlow
+    - key: ui-newCounterSignatureFlow
       name: '[UI] New counter signature flow'
       type: BOOLEAN_FLAG_TYPE
       description: Counter signature flag

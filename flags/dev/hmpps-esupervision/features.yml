@@ -48,6 +48,11 @@ flags:
       type: BOOLEAN_FLAG_TYPE
       description: Use dedicated photo API, otherwise use the esupervisino-api
       enabled: true
+    - key: blockDeceasedCheckins
+      name: blockDeceasedCheckins
+      type: BOOLEAN_FLAG_TYPE
+      description: Manage online check ins pages redirect back to the case in MPOP when the person has a date of death
+      enabled: true
 segments:
     - key: test-environment
       name: Test environment

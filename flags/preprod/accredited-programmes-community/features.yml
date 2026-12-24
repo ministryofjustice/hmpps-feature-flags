@@ -8,4 +8,4 @@ flags:
       name: create-referrals-from-probation-case-events
       type: BOOLEAN_FLAG_TYPE
       description: Flag to determine whether Building Choices referrals are created directly from probation case requirement and licence condition created events, alongside Find and Refer
-      enabled: false
+      enabled: true

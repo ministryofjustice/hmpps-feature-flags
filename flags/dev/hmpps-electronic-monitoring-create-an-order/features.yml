@@ -21,3 +21,7 @@ flags:
       name: get-api-enabled
       type: BOOLEAN_FLAG_TYPE
       enabled: true
+    - key: cvl-integration-enabled
+      name: cvl-integration-enabled
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true

@@ -24,4 +24,4 @@ flags:
     - key: cvl-integration-enabled
       name: cvl-integration-enabled
       type: BOOLEAN_FLAG_TYPE
-      enabled: true
+      enabled: false

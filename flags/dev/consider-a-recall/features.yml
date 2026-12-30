@@ -144,6 +144,7 @@ flags:
             keys:
                 - Counter-Signature-RollOut-2027
             operator: OR_SEGMENT_OPERATOR
+            value: true
 segments:
     - key: PPUD-Oct-2025-rollout
       name: PPUD Oct 2025 rollout
